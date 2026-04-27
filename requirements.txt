@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+asyncpg
+python-jose[cryptography]
+opencv-python-headless
+numpy
+Pillow
+boto3
+redis
+celery[redis]
+httpx
+python-multipart
+ultralytics
+segment-anything @ git+https://github.com/facebookresearch/segment-anything.git
